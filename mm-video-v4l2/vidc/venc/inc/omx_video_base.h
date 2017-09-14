@@ -647,6 +647,7 @@ class omx_video: public qc_omx_component
         int pending_output_buffers;
 
         unsigned int m_out_bm_count;
+        unsigned int m_client_out_bm_count;
         unsigned int m_inp_bm_count;
         unsigned int m_flags;
         unsigned int m_etb_count;
