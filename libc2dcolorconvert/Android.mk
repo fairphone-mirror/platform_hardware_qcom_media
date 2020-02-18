@@ -9,11 +9,10 @@ LOCAL_C_INCLUDES := \
     $(TOP)/frameworks/av/include/media/stagefright \
     $(TOP)/frameworks/native/include/media/openmax \
     $(TOP)/$(call project-path-for,qcom-display)/libcopybit \
-    $(TARGET_OUT_HEADERS)/qcom/display/
+    $(TARGET_OUT_HEADERS)/qcom/display/ \
+    $(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/usr/include
 
 LOCAL_SHARED_LIBRARIES := libutils liblog libdl
-
-LOCAL_HEADER_LIBRARIES := generated_kernel_headers
 
 LOCAL_MODULE_TAGS := optional
 
