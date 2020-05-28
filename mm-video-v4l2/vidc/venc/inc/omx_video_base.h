@@ -647,6 +647,8 @@ class omx_video: public qc_omx_component
         int pending_output_buffers;
 
         unsigned int m_out_bm_count;
+        unsigned int m_client_out_bm_count;
+        unsigned int m_client_in_bm_count;
         unsigned int m_inp_bm_count;
         unsigned int m_flags;
         unsigned int m_etb_count;
@@ -661,6 +663,7 @@ class omx_video: public qc_omx_component
         extra_data_handler extra_data_handle;
         bool hw_overload;
 
+        bool m_buffer_freed;
 };
 
 #endif // __OMX_VIDEO_BASE_H__
